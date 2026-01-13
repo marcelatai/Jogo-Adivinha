@@ -1,0 +1,71 @@
+/* == CSS Reset == */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* == Estilo geral da página == */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    width: 350px;
+    margin: auto;
+    padding-top: 40px;
+}
+header {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/* == Título == */
+h1 {
+    color: #3f3f3f;
+}
+
+/* == Texto explicativo ==*/
+p {
+    color: #272727;
+}
+/* == Campo Palpite == */
+input {
+    padding: 10px;
+    width: 50%;
+    margin-top: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+}
+ /* == Remove as setas input == */
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+/* == Botão chutar == */
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #d63356;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* == Efeito ao passar o mouse == */
+button:hover {
+    background-color: #8d3096;
+}
+/* == Mensagens do jogo ==*/
+#mensagem {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* == Tentativas restantes == */
+#tentativas {
+    margin-top: 10px;
+    color: #3f3e3e;
+}
